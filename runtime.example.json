@@ -1,0 +1,16 @@
+{
+  "cmc": "/path/to/chainmaker/bin/cmc",
+  "sdk_config": "/path/to/local/sdk-owner.yml",
+  "sdk_configs": {
+    "owner": "/path/to/local/sdk-owner.yml",
+    "recipient": "/path/to/local/sdk-recipient.yml"
+  },
+  "contract": "wsddd_cmnfa",
+  "accounts": {
+    "owner": "<owner certificate address in lowercase hex>",
+    "recipient": "<recipient certificate address in lowercase hex>"
+  },
+  "evidence_directory": "./evidence",
+  "host": "127.0.0.1",
+  "port": 18080
+}

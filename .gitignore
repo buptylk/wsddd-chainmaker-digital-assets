@@ -1,0 +1,17 @@
+/runtime.json
+/runtime.vm.json
+/sdk*.yml
+/sdk*.yaml
+/evidence/
+/vendor/
+/.venv/
+/contract/wsddd_cmnfa
+/contract/wsddd_cmnfa.7z
+__pycache__/
+*.pyc
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
